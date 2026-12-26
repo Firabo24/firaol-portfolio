@@ -93,8 +93,6 @@ Contact
 
 href="/cv"
 
-download
-
 className="
 rounded-full
 bg-[#C9A227]
