@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowUpRight, ExternalLink } from "lucide-react";
+import { ArrowUpRight, Code2, ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import { projects } from "../../data/projects";
 import { fadeIn, staggerContainer } from "../../animations/fade";
@@ -27,8 +27,17 @@ export default function Projects() {
                 className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl transition hover:border-[#C9A227]/50"
               >
                 <div className="grid lg:grid-cols-2">
-                  <div className="relative min-h-[300px] bg-black/30">
-                    <Image src={project.image} alt={project.title} fill className="object-cover transition duration-700 group-hover:scale-105" />
+                  <div className="relative flex min-h-[300px] items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_50%_30%,rgba(198,161,91,0.16),transparent_58%),linear-gradient(145deg,#111827,#080A0A)] p-8">
+                    {project.image ? (
+                      <Image src={project.image} alt={project.title} fill className="object-contain p-10 transition duration-700 group-hover:scale-105" unoptimized={project.image.endsWith(".svg")} />
+                    ) : (
+                      <div className="flex flex-col items-center gap-5 text-center">
+                        <div className="flex h-20 w-20 items-center justify-center rounded-3xl border border-[#C6A15B]/25 bg-[#C6A15B]/10 text-[#D8BC78]">
+                          <Code2 size={34} strokeWidth={1.4} />
+                        </div>
+                        <span className="text-xs uppercase tracking-[0.28em] text-white/45">Experimentation / prototypes</span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="p-8 lg:p-12">
