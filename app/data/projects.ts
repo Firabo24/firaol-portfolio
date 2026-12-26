@@ -4,7 +4,7 @@ export const projects = [
     category: "Healthcare Infrastructure Prototype",
     description:
       "A healthcare infrastructure prototype exploring patient identity, record continuity, offline-first workflows, interoperability foundations and governed decision support for low-connectivity environments.",
-    image: "/images/projects/jano-health.png",
+    image: "/images/jano-primary-dark.svg",
     technologies: [
       "React",
       "TypeScript",
