@@ -17,7 +17,6 @@ import {
   RefreshCw,
   ShieldCheck,
   WifiOff,
-  Workflow,
 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -245,7 +244,7 @@ export default function JanoHealthCaseStudy() {
               <p className="mt-5 text-sm leading-7 text-white/55">The workflow is designed to show where an action happens, what context it uses and what remains pending when the connection drops.</p>
             </div>
             <div className="space-y-3">
-              {workflow.map(([number, title, copy], index) => (
+              {workflow.map(([number, title, copy]) => (
                 <div key={number} className="grid grid-cols-[42px_1fr] gap-4 rounded-xl border border-white/10 bg-black/20 p-4 sm:grid-cols-[52px_1fr] sm:p-5">
                   <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#C6A15B]/35 text-xs font-semibold text-[#D8BC78]">{number}</span>
                   <div>
