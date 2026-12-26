@@ -91,7 +91,7 @@ Contact
 
 <a
 
-href="/documents/Firaol_Worku_CV.pdf"
+href="/cv"
 
 download
 
