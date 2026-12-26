@@ -3,7 +3,6 @@
 import { useMemo, useState } from "react";
 import Image from "next/image";
 import {
-  Activity,
   AlertCircle,
   Check,
   CheckCircle2,
