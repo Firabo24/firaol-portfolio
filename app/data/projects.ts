@@ -31,7 +31,7 @@ export const projects = [
     category: "Artificial Intelligence",
     description:
       "Exploring AI applications, intelligent assistants, automation workflows and modern AI development patterns.",
-    image: "/images/projects/ai.png",
+    image: "",
     technologies: ["Python", "LLMs", "AI agents"],
     features: ["Prompt and evaluation workflows", "AI workflow design"],
     github: "",
