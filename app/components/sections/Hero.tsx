@@ -253,7 +253,7 @@ Explore My Work
 
 <a
 
-href="/resume.pdf"
+href="/cv"
 
 className="
 flex
@@ -270,7 +270,7 @@ hover:bg-white/10
 
 >
 
-Download CV
+View Résumé
 
 </a>
 
