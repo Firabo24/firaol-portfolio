@@ -242,7 +242,7 @@ export default function JanoHealthCaseStudy() {
         <section className="rounded-[2rem] border border-white/10 bg-[#111312] p-6 sm:p-10 lg:p-12">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
-              <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">04 / End-to-end journey</p>
+              <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">05 / End-to-end journey</p>
               <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-4xl">From a local record to a traceable update.</h2>
               <p className="mt-5 text-sm leading-7 text-white/55">The workflow is designed to show where an action happens, what context it uses and what remains pending when the connection drops.</p>
             </div>
@@ -262,7 +262,7 @@ export default function JanoHealthCaseStudy() {
 
         <section className="py-20">
           <div className="mb-10 max-w-2xl">
-            <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">05 / System thinking</p>
+            <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">06 / System thinking</p>
             <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">The interface reflects the underlying boundaries.</h2>
             <p className="mt-4 text-sm leading-7 text-white/55">This is the current prototype architecture, not a claim that every external service is production-connected.</p>
           </div>
@@ -292,7 +292,7 @@ export default function JanoHealthCaseStudy() {
 
         <section className="grid gap-10 border-t border-white/10 py-20 lg:grid-cols-2">
           <div>
-            <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">06 / Implementation and evidence</p>
+            <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">07 / Implementation and evidence</p>
             <h2 className="mt-4 text-3xl font-semibold sm:text-4xl">A working software prototype, with clear limits.</h2>
             <p className="mt-5 text-sm leading-7 text-white/55">The repository includes regression suites for offline architecture, failure recovery, security boundaries, patient and encounter workflows, diagnostics, FHIR-related interoperability, identity and consent, synchronization and backend adapters.</p>
             <p className="mt-4 text-sm leading-7 text-white/55">These are software tests. They do not establish clinical effectiveness, regulatory approval, production readiness or patient safety.</p>
@@ -310,7 +310,7 @@ export default function JanoHealthCaseStudy() {
         </section>
 
         <section className="rounded-[2rem] border border-[#C6A15B]/25 bg-gradient-to-br from-[#1A1710] to-[#101211] p-7 sm:p-10">
-          <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">07 / What comes next</p>
+          <p className="text-xs uppercase tracking-[0.28em] text-[#C6A15B]">08 / What comes next</p>
           <h2 className="mt-4 max-w-3xl text-3xl font-semibold leading-tight sm:text-4xl">Validate the workflow with the people who will depend on it.</h2>
           <p className="mt-5 max-w-3xl text-sm leading-7 text-white/65">The next design cycle is structured co-design with clinicians, health-information staff and facility administrators, followed by task-based usability testing under simulated low-bandwidth and offline conditions. Findings should change the product—not simply decorate the case study.</p>
           <div className="mt-8 flex flex-wrap gap-3">
