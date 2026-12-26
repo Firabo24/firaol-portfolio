@@ -8,29 +8,6 @@ export const metadata: Metadata = {
     "Résumé of Firaol Worku: software development, AI systems and digital health product building.",
 };
 
-const skills = [
-  "React",
-  "TypeScript",
-  "JavaScript",
-  "Python",
-  "Node.js",
-  "Express",
-  "Vite",
-  "Tailwind CSS",
-  "IndexedDB",
-  "Firebase SDK",
-  "Machine learning",
-  "Deep learning foundations",
-  "LLM applications",
-  "AI evaluation",
-  "AI-assisted prototyping",
-  "UI/UX",
-  "Workflow modelling",
-  "System architecture",
-  "Git / GitHub",
-  "Vercel",
-];
-
 export default function ResumePage() {
   return (
     <main className="min-h-screen bg-[#F5F2EB] px-4 py-8 text-[#171916] sm:px-8 print:bg-white print:p-0">
