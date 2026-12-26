@@ -6,6 +6,7 @@ export const skills = [
     icon: Code2,
     skills: [
       "React",
+      "Next.js",
       "TypeScript",
       "JavaScript",
       "HTML5",
