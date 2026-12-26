@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import ProductPrototype from "../../components/sections/ProductPrototype";
 import {
   Activity,
   ArrowDown,
@@ -235,6 +236,8 @@ export default function JanoHealthCaseStudy() {
             })}
           </div>
         </section>
+
+        <ProductPrototype />
 
         <section className="rounded-[2rem] border border-white/10 bg-[#111312] p-6 sm:p-10 lg:p-12">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
