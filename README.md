@@ -17,6 +17,10 @@ A healthcare infrastructure prototype focused on patient identity, information c
 
 The case study distinguishes implemented prototype behaviour from simulated workflows and integrations that remain unconfigured. It does not claim live hospital deployment, Fayda verification, Ministry of Health connectivity, clinical validation or production authorization.
 
+## Recognition
+
+- Second Place Recognition — Harvard Health Systems Innovation Lab AI Hackathon 2026 (Ethiopia).
+
 ## Current technical focus
 
 - **Frontend and product:** React, TypeScript, Next.js, Vite, Tailwind CSS
