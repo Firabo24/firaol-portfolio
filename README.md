@@ -1,69 +1,35 @@
-# Firaol Worku Portfolio
+# Firaol Worku — Portfolio
 
-Personal portfolio website showcasing my journey as a software developer, AI enthusiast, and healthcare technology innovator.
+Personal portfolio for my work across software development, AI systems and digital health.
 
-## 🚀 About Me
+## About
 
-I am a healthcare student and self-trained software developer focused on building intelligent systems that solve real-world problems.
+I am a self-taught software developer and healthcare-trained founder-builder interested in creating practical systems for real-world problems. My work combines product thinking, interface implementation, AI experimentation and healthcare workflow design.
 
-My interests include:
+## Featured case study
 
-- Artificial Intelligence
-- Full Stack Development
-- Digital Health
-- Healthcare Information Systems
+### Jano Health
 
+A healthcare infrastructure prototype focused on patient identity, information continuity, offline-first workflows, interoperability foundations and governed decision support.
 
-## 🏥 Featured Project
+- [Read the Jano Health product case study](/work/jano-health)
+- [Explore the source repository](https://github.com/Firabo24/jano-health-prototype-)
 
-## Jano Health
+The case study distinguishes implemented prototype behaviour from simulated workflows and integrations that remain unconfigured. It does not claim live hospital deployment, Fayda verification, Ministry of Health connectivity, clinical validation or production authorization.
 
-An AI-powered digital healthcare ecosystem designed to improve healthcare accessibility through:
+## Recognition
 
-- Offline-first Electronic Health Records
-- AI Clinical Decision Support
-- Healthcare Worker Tools
-- Digital Health Wallet
+- Second Place Recognition — Harvard Health Systems Innovation Lab AI Hackathon 2026 (Ethiopia).
 
+## Current technical focus
 
-## 🛠 Technologies
+- **Frontend and product:** React, TypeScript, Next.js, Vite, Tailwind CSS
+- **Backend and data:** Node.js, Express, IndexedDB, Firebase / Firestore adapters
+- **AI:** Python, model evaluation, LLM workflows and human-governed decision support
+- **Product practice:** workflow modelling, code-first prototyping, interface architecture and safety-oriented interaction design
 
-Frontend:
+## Contact
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-
-
-Backend:
-
-- Django
-- FastAPI
-- PostgreSQL
-
-
-AI:
-
-- Machine Learning
-- AI Agents
-- LLM Systems
-
-
-## 🏆 Achievement
-
-Harvard Health Systems Innovation Lab AI Hackathon 2026
-
-Second Place Recognition — Ethiopia
-
-
-## 📞 Contact
-
-Email:
-your-email@example.com
-
-GitHub:
-your-link
-
-LinkedIn:
-your-link
+- **Email:** firabo24@gmail.com
+- **GitHub:** https://github.com/Firabo24
+- **LinkedIn:** https://linkedin.com/in/firaolworku

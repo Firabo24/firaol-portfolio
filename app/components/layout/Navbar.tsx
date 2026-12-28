@@ -91,9 +91,7 @@ Contact
 
 <a
 
-href="/documents/Firaol_Worku_CV.pdf"
-
-download
+href="/cv"
 
 className="
 rounded-full

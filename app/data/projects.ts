@@ -1,93 +1,41 @@
 export const projects = [
-
-{
-title:"Jano Health",
-
-category:"AI Digital Healthcare Platform",
-
-description:
-"An AI-powered healthcare platform designed to improve healthcare accessibility in low-resource environments through offline-first electronic health records, clinical decision support, and intelligent healthcare workflows.",
-
-
-image:"/images/projects/jano-health.png",
-
-
-technologies:[
-
-"React",
-"Next.js",
-"TypeScript",
-"Tailwind CSS",
-"Django",
-"FastAPI",
-"PostgreSQL",
-"AI"
-
-],
-
-
-features:[
-
-"Offline-first Electronic Health Record",
-
-"AI Clinical Decision Support",
-
-"Healthcare Worker Dashboard",
-
-"Patient Management System",
-
-"Digital Health Wallet"
-
-],
-
-
-github:"#",
-
-demo:"#",
-
-featured:true
-
-},
-
-
-
-{
-
-title:"Personal AI Experiments",
-
-category:"Artificial Intelligence",
-
-description:
-"Exploring AI applications, intelligent assistants, automation workflows, and modern AI development patterns.",
-
-
-image:"/images/projects/ai.png",
-
-
-technologies:[
-
-"Python",
-"LLMs",
-"AI Agents"
-
-],
-
-
-features:[
-
-"Prompt Engineering",
-
-"AI Workflow Design"
-
-],
-
-
-github:"#",
-
-demo:"#",
-
-featured:false
-
-}
-
+  {
+    title: "Jano Health",
+    category: "Healthcare Infrastructure Prototype",
+    description:
+      "A healthcare infrastructure prototype exploring patient identity, record continuity, offline-first workflows, interoperability foundations and governed decision support for low-connectivity environments.",
+    image: "/images/jano-primary-dark.svg",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "IndexedDB",
+      "Express",
+      "Firebase SDK",
+      "AI integration",
+    ],
+    features: [
+      "Facility-scoped patient registry and chart workflows",
+      "Local persistence and synchronization queue",
+      "Event-backed audit and conflict visibility",
+      "Human-reviewed AI decision-support interface",
+    ],
+    github: "https://github.com/Firabo24/jano-health-prototype-",
+    demo: "",
+    caseStudy: "/work/jano-health",
+    featured: true,
+  },
+  {
+    title: "Personal AI Experiments",
+    category: "Artificial Intelligence",
+    description:
+      "Exploring AI applications, intelligent assistants, automation workflows and modern AI development patterns.",
+    image: "",
+    technologies: ["Python", "LLMs", "AI agents"],
+    features: ["Prompt and evaluation workflows", "AI workflow design"],
+    github: "",
+    demo: "",
+    featured: false,
+  },
 ];
